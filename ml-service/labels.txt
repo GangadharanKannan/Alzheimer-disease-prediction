@@ -1,0 +1,4 @@
+0 Non Demented
+1 Very Mild Demented
+2 Mild Demented
+3 Moderate Demented
